@@ -1,0 +1,75 @@
+/* -----------------------creating explore-menu section -----------------------*/
+.explore-menu{
+  background:#f2f4f8;
+  text-align: center;
+  padding: 50px;
+}
+
+.explore-menu h2{
+   font-weight: bold;
+   position: relative;
+   font-size: 28px;
+   text-align: left;
+   left: 30px;
+   margin-bottom: 20px;
+}
+.explore-menu .underline{
+  display: inline-block;
+  width: 40px;
+  height: 5px;
+  background: #e4002b;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+.menu-carousel{
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 1rem;
+  scroll-snap-type: x mandatory;
+
+}
+/* 60% 60% 60% 60% / 80% 80% 30% 30%; */
+
+ .menu-card{
+  background: white;
+  padding: 20px ;
+  width: 600px;
+  text-align: center ;
+  border-radius: 60% 60% 0% 60% / 80% 80% 0% 80% ;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  /* margin-right: 20px; */
+  transition: ease-in-out 0.3s ease;
+}
+.menu-card :hover{
+  transform: scale(1.2);
+
+}
+
+
+.menu-card img{
+  width: 150px;
+  height: auto;
+  /* margin-top: 20px; */
+  margin-bottom: 10px;
+  cursor: pointer;
+  
+}
+
+
+.menu-card p{
+  margin: 0; 
+   font-weight: bold;
+   font-size: 12px;
+}
+.menu-card .underline{
+  width: 50px;
+  height: 3px;
+  margin: 5px auto 0;
+  border-radius: 2px;
+  position: relative;
+
+}

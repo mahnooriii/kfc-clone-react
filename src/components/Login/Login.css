@@ -1,0 +1,152 @@
+/* General Page Styling */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-color: #f5f6f8;
+}
+
+/* Container to center the card */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Back Button Style */
+.back-button {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  font-size: 24px;
+  color: red;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+
+.card {
+  background-color: white;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; 
+  width: 100%;
+  max-width: 900px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  gap: 40px;
+  align-items: center;
+  justify-content: center; 
+}
+
+
+.card img {
+  width: 300px;
+  max-width: 100%; 
+  height: auto;
+  object-fit: contain;
+}
+
+
+
+.form-container {
+  flex: 1;
+  min-width: 250px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Welcome Text */
+.form-container h1 {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0 0 10px;
+}
+
+/* Label */
+.form-container label {
+  font-size: 14px;
+  margin: 20px 0 10px;
+  color: #333;
+}
+
+/* Input with Country Code */
+.input-group {
+  display: flex;
+  align-items: center;
+  background-color: #d1d1d1;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+}
+
+.input-group .prefix {
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  flex: 1;
+}
+
+/* Login Button */
+.logi-btn {
+  background-color: #f4b4b9;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: background 0.3s ease;
+}
+
+.logi-btn:hover {
+  background-color: #e39399;
+}
+
+/* Google Login Button */
+.google-btn {
+  background-color: #e4002b;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 6px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.google-btn:hover {
+  background-color: #c70024;
+}
+
+/* Google Icon in Button */
+.google-icon {
+  background-color: white;
+  color: red;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}

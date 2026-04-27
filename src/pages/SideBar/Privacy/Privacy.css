@@ -1,0 +1,45 @@
+
+        body{
+            text-align: center;
+            justify-content: center;
+            /* padding: 50px; */
+            background-color: #f1f2f4;
+
+        }
+        .section{
+            padding: 30px;
+            margin: 0 auto;
+            max-width: 70%;  
+            position: relative;
+            left: 30px;
+        }
+
+        h3{
+            font-size: 12px;
+            font-weight: 200;
+            color: #606060;
+        }
+        p{
+            text-align: left;
+            color: #606060;
+            max-width: 800px;
+            font-weight: 400;
+            padding: 20px;
+            justify-content: center;
+            
+        }
+        h2{
+            text-align: left;
+            font-size: 18px;
+            position: relative;
+            top: 20px;
+            left: 20px;
+            font-weight: 600;
+        }
+        ul li{
+            text-align: left;
+            color: #4f4f4f;
+            max-width: 800px;
+            font-weight: 400;
+            justify-content: center;
+        }

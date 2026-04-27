@@ -1,0 +1,135 @@
+ 
+
+    body {
+          margin: 0;
+          font-family: Arial, sans-serif;
+          background-color: white;
+        }
+    
+        .section {
+          background-color:#f3f5f9;
+          margin: 40px auto;
+          max-width: 1200px;
+          padding: 20px;
+          box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+    
+        .top-content {
+          display: flex;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          gap: 20px;
+        }
+    
+        .top-text {
+          flex: 1 1 60%;
+          font-size: 16px;
+          /* color: #000; */
+        }
+        .top-text p{
+          font-size: 14px;
+          line-height: 1.6;
+
+        }
+    
+        .highlight-box {
+          flex: 1 1 35%;
+          background-color: #e4002b;
+          color: white;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          text-align: center;
+          font-weight: bold;
+          padding: 20px;
+          min-height: 120px;
+        }
+        .highlight-box p{
+          font-size: 14px;
+          color: white;
+        }
+    
+        .history-section {
+          display: flex;
+          flex-wrap: wrap;
+          margin-top: 40px;
+          gap: 30px;
+        }
+    
+        
+    
+        .history-img img {
+          width: 500px;
+          height: 300px;
+          border-radius: 10px;
+        }
+    
+        .history-text {
+          flex: 1 1 50%;
+        }
+    
+        .history-text h2 {
+          margin-top: 0;
+          font-size: 24px;
+        }
+    
+        .history-text p {
+          font-size: 14px;
+          line-height: 1.6;
+        }
+        
+
+      .cardi-container {
+      padding-top: 50px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-gap: 20px;
+      max-width: 600px;
+      align-items: center;
+      position: relative;
+      left: 40px;
+  
+    }
+
+    .cardi {
+      padding: 20px;
+      background-color: white;
+      padding: 20px;
+      width: 500px;
+      border-radius: 2px;
+      box-shadow:  1px 1px 9px rgba(0,0,0,0.1);
+      text-align: center;}
+
+      .cardi img{
+        width: 100px;
+        height: 100px;
+      }
+      .cardi p{
+        font-size: 12px;
+      }
+      .Best-chicken img{
+        width: 100%;
+        height: auto;
+      }
+      .Best-chicken h3{
+         font-weight: bold;
+         padding-top:40px ;
+      }
+
+      .Facts img{
+        width: 100%;
+      }
+
+      .bhook{
+        text-align: center;
+        background-color: white;
+        padding-top: 30px;
+      }
+      .bhook img{
+        width: 30%;
+        height: 30%;
+      }
+      .bhook p{ 
+        font-size: 12px;
+        padding: 40px ;
+      }
